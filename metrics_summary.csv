@@ -1,0 +1,4 @@
+model,best_params,best_score_f1_macro,best_score_accuracy,best_score_balanced_accuracy,best_score_roc_auc
+rf,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.7753205561481447,0.8503996679655667,0.7516252664783245,0.9093120001777667
+logreg,"{""C"": 0.1, ""l1_ratio"": 0.1, ""penalty"": ""elasticnet""}",0.7731102488333838,0.8170026258853872,0.8021565748928735,0.8915857723045968
+tree,"{""criterion"": ""gini"", ""max_depth"": null, ""min_samples_leaf"": 20, ""min_samples_split"": 2}",0.7673578949572892,0.8355968662209935,0.756246212223178,0.883884294845375
